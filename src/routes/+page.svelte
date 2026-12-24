@@ -21,7 +21,7 @@
 		},
 		{
 			title: 'Honest about scale',
-			text: 'A toothbrush swap saves grams; a flight skipped saves a tonne. We tell you which decisions are big and which are rounding errors.'
+			text: 'A toothbrush swap saves a few kilograms a year; a long flight skipped saves a tonne. We tell you which decisions are big and which are rounding errors.'
 		}
 	];
 </script>
@@ -106,7 +106,7 @@
 <section class="hairline border-t">
 	<div class="mx-auto max-w-5xl px-6 py-20 lg:px-8">
 		<div class="mb-10 flex items-baseline justify-between">
-			<p class="eyebrow">Recent assessments</p>
+			<p class="eyebrow">Featured assessments</p>
 			<a
 				href="{base}/assessments"
 				class="text-sm text-stone-500 transition-colors hover:text-stone-800 dark:text-stone-400 dark:hover:text-stone-200"

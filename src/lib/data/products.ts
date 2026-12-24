@@ -140,6 +140,9 @@ export interface Product {
 	sources: Source[];
 }
 
+/** When the figures were last checked against each other (not against the sources). */
+export const lastReviewed = 'December 2026';
+
 export const verdictLabels: Record<VerdictTier, string> = {
 	genuine: 'Genuinely better',
 	conditional: 'Depends on your habits',
@@ -207,7 +210,7 @@ export const products: Product[] = [
 					unit: 'uses',
 					against: 'a plastic manual brush replaced on the same schedule',
 					achievability: 'easy',
-					note: 'No payback needed — the swap saves roughly 4 kg CO2e per year versus virgin plastic (medium confidence on the absolute number). Real, but tiny: about the footprint of driving 15–20 km. Skipping an electric brush saves ~10× more.'
+					note: 'No payback needed — the swap saves roughly 4 kg CO2e per year versus virgin plastic (medium confidence on the absolute number). Real, but tiny: about the footprint of driving 15–20 km. Choosing bamboo over an electric brush saves about twice that (~8 kg).'
 				}
 			},
 			usePhase: {
@@ -322,7 +325,7 @@ export const products: Product[] = [
 			comparison: {
 				baseline: 'What you were actually drinking from before',
 				baselineNote:
-					'The baseline changes everything here. Against a daily bottled-water habit (~0.09 kg CO2e per 500 ml PET bottle), the steel bottle wins within weeks. Against tap water in a glass you already own, it never wins — the glass had no footprint to beat.',
+					'The baseline changes everything here. Against a daily bottled-water habit (~0.09 kg CO2e per 500 ml PET bottle), the steel bottle wins within a couple of months. Against tap water in a glass you already own, it never wins — the glass had no footprint to beat.',
 				productionCarbon: 4,
 				baselineAnnualCarbon: 33,
 				annualImpacts: {
@@ -332,11 +335,11 @@ export const products: Product[] = [
 					note: 'Steel bottle production amortized over its 8-year realistic lifetime; baseline is 365 bottles of bottled water a year (UNEP / Green Alliance figures). Washing energy is excluded — it can rival production and is the main use-phase cost of the steel bottle. Against tap water in a glass you already own, the baseline column is effectively zero.'
 				},
 				breakEven: {
-					value: 25,
+					value: 45,
 					unit: 'uses',
 					against: 'buying one 500 ml bottled water per day',
 					achievability: 'realistic',
-					note: 'UNEP\'s LCA meta-review puts the carbon break-even at roughly 10–30 uses — a few weeks for a daily bottled-water buyer. But on metal-resource-depletion metrics it takes hundreds of uses, and versus tap water in an existing glass there is no break-even at all.'
+					note: 'This page\'s own figures (4 kg to make, ~0.09 kg per bottle avoided) give about 45 uses — six or seven weeks for a daily bottled-water buyer. UNEP\'s LCA meta-review puts it lower, at roughly 10–30 uses, for lighter bottles. But on metal-resource-depletion metrics it takes hundreds of uses, and versus tap water in an existing glass there is no break-even at all.'
 				}
 			},
 			usePhase: {
@@ -751,7 +754,7 @@ export const products: Product[] = [
 					unit: 'years',
 					against: 'cheap lamps failing every 3–5 years',
 					achievability: 'demanding',
-					note: 'Avoiding 4–6 cheap-lamp replacements saves roughly 20–100 kg CO2e of embodied impact plus several kg of effectively unrecyclable e-waste — but only if you keep this lamp 15+ years and actually order the spare part when it fails. Electricity use is a wash either way.'
+					note: 'Over 15 years this page\'s figures put the saving at only about 8 kg CO2e of embodied impact (15 kg for this lamp versus ~22 kg of cheap ones), plus a kilogram or two of effectively unrecyclable e-waste — and only if you keep this lamp 15+ years and actually order the spare part when it fails. Electricity use is a wash either way.'
 				}
 			},
 			usePhase: {
@@ -997,11 +1000,11 @@ export const products: Product[] = [
 					note: 'Production only; the cup amortized over five years of a weekday habit, the baseline as 260 lined paper cups with lids (UNEP meta-review figures). Washing energy — the reusable cup\'s main running cost — is excluded and can be significant if you hot-wash after every coffee.'
 				},
 				breakEven: {
-					value: 30,
+					value: 50,
 					unit: 'uses',
 					against: 'a takeaway coffee in a disposable cup every weekday',
 					achievability: 'realistic',
-					note: 'Six weeks of weekday coffees, washing efficiently. Literature range is roughly 20–100 uses; wasteful washing sits you at the far end. The habit that never works: buying a new cup each time you leave yours at the office.'
+					note: 'About ten weeks of weekday coffees, washing efficiently (3 kg to make, ~0.06 kg per disposable avoided). Literature range is roughly 20–100 uses; wasteful washing sits you at the far end. The habit that never works: buying a new cup each time you leave yours at the office.'
 				}
 			},
 			usePhase: {
@@ -1018,7 +1021,7 @@ export const products: Product[] = [
 			},
 			verdict: {
 				tier: 'conditional',
-				headline: 'Pays off in weeks for a daily habit — if washing stays sane',
+				headline: 'Pays off in a few months for a daily habit — if washing stays sane',
 				bottomLine:
 					'For an actual weekday takeaway habit this is one of the faster paybacks in the reusables aisle: tens of uses against a disposable cup that\'s effectively unrecyclable. The conditions: you must remember it, wash it efficiently, and not own five. For the occasional coffee, the maths never starts — the café\'s ceramic cup was already the right answer.',
 				caveats: [

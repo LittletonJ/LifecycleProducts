@@ -8,8 +8,7 @@
 
 	const navItems = [
 		{ href: '/assessments', label: 'Assessments' },
-		{ href: '/methodology', label: 'Methodology' },
-		{ href: '/store', label: 'Store' }
+		{ href: '/methodology', label: 'Methodology' }
 	];
 
 	function isActive(href: string): boolean {

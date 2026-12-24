@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { base } from '$app/paths';
+	import { lastReviewed } from '$lib/data/products';
 </script>
 
 <footer class="hairline mt-auto border-t">
@@ -21,13 +22,12 @@
 					<ul class="space-y-2.5 text-sm">
 						<li><a href="{base}/assessments" class="text-stone-500 transition-colors hover:text-stone-800 dark:text-stone-400 dark:hover:text-stone-200">Assessments</a></li>
 						<li><a href="{base}/methodology" class="text-stone-500 transition-colors hover:text-stone-800 dark:text-stone-400 dark:hover:text-stone-200">Methodology</a></li>
-						<li><a href="{base}/store" class="text-stone-500 transition-colors hover:text-stone-800 dark:text-stone-400 dark:hover:text-stone-200">Store</a></li>
 					</ul>
 				</div>
 			</div>
 		</div>
 		<div class="hairline mt-12 border-t pt-6 text-xs text-stone-400 dark:text-stone-500">
-			<p>&copy; {new Date().getFullYear()} Lifecycle · A concept site for demonstration purposes only.</p>
+			<p>&copy; {new Date().getFullYear()} Lifecycle · A finished concept project, no longer updated. Figures checked for internal consistency in {lastReviewed}; cited sources were not re-verified.</p>
 		</div>
 	</div>
 </footer>

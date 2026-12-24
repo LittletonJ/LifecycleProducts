@@ -1,6 +1,8 @@
 # Lifecycle
 
-Honest, research-grounded product assessments built with SvelteKit and TailwindCSS. Self-hosted on a solar-powered Raspberry Pi 4B.
+Honest, research-grounded product assessments built with SvelteKit and TailwindCSS.
+
+**Status: finished, frozen December 2026.** No new assessments are planned: going deeper needs primary LCA data we don't have. The figures were checked against each other in December 2026 (see `lastReviewed` in `products.ts`); the cited sources were not re-verified.
 
 ## The evaluation philosophy
 
@@ -105,13 +107,12 @@ src/
 │   ├── assessments/              # listing (verdict/category filters) + [id] detail
 │   ├── methodology/              # single consolidated methodology page
 │   │   └── references/           # research citations
-│   └── store/                    # coming soon
 └── app.css                       # design tokens + utilities
 ```
 
 ## Deployment
 
-Self-hosted on a Raspberry Pi 4B with solar power. `npm run build` and serve the static files.
+Fully prerendered static site. `npm run build` writes plain files to `build/`; no Node process is needed to serve them. When hosted under a path prefix, set it at build time: `BASE_PATH=/lifecycle npm run build`.
 
 ## Contributing
 
@@ -119,4 +120,4 @@ Self-hosted on a Raspberry Pi 4B with solar power. `npm run build` and serve the
 2. Prefer honest ranges over false precision; flag confidence levels
 3. Keep verdict copy concise and actionable
 4. Test dark mode for new UI
-5. Keep the site lightweight — it runs on solar
+5. Keep the site lightweight
